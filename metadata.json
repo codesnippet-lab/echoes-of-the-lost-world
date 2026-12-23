@@ -1,0 +1,6 @@
+{
+  "name": "Echoes of the Lost World",
+  "description": "A complete 2D pixel-art adventure platformer built with Phaser.js featuring three playable worlds, three heroes, power-ups, hidden areas, and a multi-phase boss battle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
